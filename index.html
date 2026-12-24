@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lillypad Plumbing and Heating</title>
+<meta name="description" content="Lillypad looks after plumbing, gas boilers and air source heat pumps. Gas Safe registered.">
+<meta name="theme-color" content="#0c3a2e">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/mplus-rounded-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#water">Skip to the services</a>
+
+<header class="pond" id="top">
+  <canvas class="pond-canvas" aria-hidden="true"></canvas>
+  <div class="intro">
+    <img class="wordmark" src="assets/wordmark-on-dark.svg" width="972" height="410" alt="Lillypad Plumbing and Heating">
+    <h1>Plumbing, gas and heat pumps, all looked after by Lillypad.</h1>
+    <p class="actions">
+      <a class="btn" data-link="phone">Call <span data-detail="phone"></span></a>
+      <a class="btn quiet" href="#contact">Write to us</a>
+    </p>
+  </div>
+  <nav class="pads" aria-label="Services">
+    <a class="pad pad-water" href="#water" data-fill="#d3eefa"><svg viewBox="-100 -100 200 200" aria-hidden="true"><use href="#leaf" x="-100" y="-100" width="200" height="200"/></svg><span>Plumbing</span></a>
+    <a class="pad pad-gas" href="#gas" data-fill="#101317"><svg viewBox="-100 -100 200 200" aria-hidden="true"><use href="#leaf" x="-100" y="-100" width="200" height="200"/></svg><span>Gas and boilers</span></a>
+    <a class="pad pad-air" href="#air" data-fill="#a8dcf2"><svg viewBox="-100 -100 200 200" aria-hidden="true"><use href="#leaf" x="-100" y="-100" width="200" height="200"/></svg><span>Heat pumps</span></a>
+  </nav>
+  <svg width="0" height="0" aria-hidden="true"><symbol id="leaf" viewBox="-100 -100 200 200" overflow="visible"><path class="leaf-rim" d="M14 0L96-24A99 99 0 1 0 96 24Z"/><path class="leaf-face" d="M2 0L78-30A84 84 0 1 0 78 30Z"/><path class="leaf-vein" d="M0 0L-80 0M0 0L-62-50M0 0L-62 50M0 0L-20-78M0 0L-20 78M0 0L36-70M0 0L36 70"/></symbol></svg>
+</header>
+
+<main>
+<section class="water" id="water" tabindex="-1" aria-labelledby="water-h">
+  <canvas class="water-canvas" aria-hidden="true"></canvas>
+  <div class="water-top">
+    <div class="copy">
+      <h2 id="water-h">Water, where you want it</h2>
+      <p>And nowhere else. From a tap that will not stop dripping to a whole new bathroom, Lillypad does the everyday plumbing that keeps a home running.</p>
+    </div>
+    <div class="tap">
+      <svg viewBox="0 0 420 240" aria-hidden="true">
+        <path d="M420 128H176Q112 128 112 192V206" fill="none" stroke="#6c8792" stroke-width="58"/>
+        <path d="M420 116H176Q100 116 100 192V206" fill="none" stroke="#c4d6dd" stroke-width="16"/>
+        <rect x="74" y="200" width="76" height="24" rx="8" fill="#52707c"/>
+        <rect x="300" y="88" width="34" height="80" rx="8" fill="#52707c"/>
+        <rect x="205" y="58" width="26" height="52" fill="#52707c"/>
+        <g class="tap-wheel"><rect x="138" y="30" width="160" height="34" rx="17" fill="#f7931e"/><rect x="150" y="36" width="136" height="9" rx="4.500" fill="#ffc06f"/><circle cx="218" cy="47" r="22" fill="#d9750a"/></g>
+      </svg>
+      <input id="tap" type="range" min="0" max="100" value="35" aria-label="Turn the tap">
+      <label for="tap">Slide to turn the tap</label>
+    </div>
+  </div>
+  <div class="basin">
+    <ul class="floats">
+      <li>Leaks and bursts</li><li>Taps and toilets</li><li>Bathrooms</li><li>Radiators</li><li>Pipework</li><li>Outside taps</li>
+    </ul>
+    <div class="leak">
+      <h3>Got a leak right now?</h3>
+      <p>Find your stopcock, often under the kitchen sink, and turn it clockwise until it stops. Open the cold taps to empty the pipes. If water is near anything electric, stay clear of it. Then ring us.</p>
+      <a class="btn" data-link="phone">Call <span data-detail="phone"></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="gas" id="gas" tabindex="-1" aria-labelledby="gas-h">
+  <div class="gas-top">
+    <h2 id="gas-h">A good flame is a blue one</h2>
+    <p>Boilers, hobs and gas pipework, fitted, serviced and repaired by a Gas Safe registered engineer.</p>
+  </div>
+  <div class="burner"><canvas class="flame-canvas" aria-hidden="true"></canvas></div>
+  <div class="hob">
+    <div class="knob">
+      <svg viewBox="-100 -100 200 200" aria-hidden="true"><circle r="96" fill="#07090b"/><circle r="84" fill="#343b43"/><circle r="70" fill="#4a535d"/><g class="knob-turn"><rect x="-17" y="-88" width="34" height="176" rx="17" fill="#6b7681"/><rect x="-5" y="-80" width="10" height="44" rx="5" fill="#f7931e"/></g></svg>
+      <input id="knob" type="range" min="0" max="100" value="62" aria-label="Turn the gas up or down">
+      <label for="knob">Slide to turn the gas</label>
+    </div>
+    <div class="flame-talk">
+      <fieldset>
+        <legend>Show me</legend>
+        <label><input type="radio" name="flame" value="good" checked><span>A healthy flame</span></label>
+        <label><input type="radio" name="flame" value="bad"><span>A warning flame</span></label>
+      </fieldset>
+      <div class="flame-note" aria-live="polite">
+        <p data-flame="good"><b>Crisp, steady and blue.</b> The gas is burning cleanly. A yearly service is how you keep it that way.</p>
+        <p data-flame="bad"><b>Yellow, tall and floppy.</b> Unless it is a fire made to look that way, the gas may not be burning properly and could be giving off carbon monoxide. Turn it off and get it checked.</p>
+      </div>
+    </div>
+    <dl class="gas-jobs">
+      <div><dt>New boilers</dt><dd>Advice on what suits your home, then the old one out and the new one in.</dd></div>
+      <div><dt>Servicing</dt><dd>Checked, cleaned and tested, with the findings explained in plain English.</dd></div>
+      <div><dt>Repairs</dt><dd>No heat, no hot water, odd noises or a fault code you cannot shift.</dd></div>
+    </dl>
+    <p class="emergency"><b>Smell gas?</b> Open the windows, turn the gas off at the meter if you can, go outside and ring the National Gas Emergency Service on <a href="tel:0800111999">0800 111 999</a>. Do that before you ring us.</p>
+    <p class="gas-safe"><span class="badge-slot"></span><span>Gas Safe registered, number <span data-detail="gasSafeNumber"></span>. <a href="https://www.gassaferegister.co.uk/" rel="noopener">Check any engineer on the official register</a>.</span></p>
+  </div>
+</section>
+
+<section class="air" id="air" tabindex="-1" aria-labelledby="air-h">
+  <div class="air-top">
+    <div class="outside">
+      <h2 id="air-h">There is heat in cold air</h2>
+      <p>An air source heat pump collects it, concentrates it and sends it indoors to your radiators and hot water. It runs on electricity and burns nothing.</p>
+    </div>
+    <div class="inside"><p class="say">Even in a frost, the room stays warm. The pump just has to work a bit harder for it.</p></div>
+  </div>
+  <canvas class="air-canvas" aria-hidden="true"></canvas>
+  <div class="air-low">
+    <div class="outside">
+      <div class="weather">
+        <label for="weather">Change the weather</label>
+        <input id="weather" type="range" min="0" max="100" value="45">
+        <output for="weather">A cold morning</output>
+      </div>
+      <h3>Will it suit my home?</h3>
+      <p>Many homes can have one. It helps to have reasonable insulation, an outside spot with clear airflow, and room indoors for a hot water cylinder. If it is the wrong choice for your house, it is better to find out before anything is fitted.</p>
+    </div>
+    <div class="inside">
+      <h3>What does fitting one involve?</h3>
+      <p>First the house is measured room by room to work out how much heat it loses. That decides the size of the pump and whether any radiators need to be bigger. Then the outdoor unit, cylinder and controls go in, and you are shown how to run it.</p>
+      <a class="btn dark" href="#contact">Ask about a heat pump</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" tabindex="-1" aria-labelledby="contact-h">
+  <h2 id="contact-h">Drop us a line</h2>
+  <form class="letter" novalidate>
+    <p class="prose">
+      Hello Lillypad, I am <input id="f-name" name="name" aria-label="Your name" placeholder="your name" autocomplete="name" required>
+      and I live in <input id="f-place" name="place" aria-label="Your town or postcode" placeholder="town or postcode" autocomplete="postal-code" required>.
+      I need help with
+      <select id="f-topic" name="topic" aria-label="What you need help with">
+        <option>some plumbing</option><option>a leak</option><option>a new bathroom</option><option>my boiler</option><option>a new boiler</option><option>a boiler service</option><option>a heat pump</option><option>something else</option>
+      </select>.
+      You can reach me on <input id="f-reach" name="reach" aria-label="Your phone number or email" placeholder="phone or email" required>.
+    </p>
+    <label class="more" for="f-more">Anything else worth knowing</label>
+    <textarea id="f-more" name="more" rows="3" maxlength="3000"></textarea>
+    <p class="trap" aria-hidden="true"><label for="f-blank">Leave this empty</label><input id="f-blank" name="leave_blank" tabindex="-1" autocomplete="off"></p>
+    <p class="form-error" role="alert"></p>
+    <p class="actions send">
+      <button class="btn dark" type="submit" data-send="now" hidden>Send it now</button>
+      <button class="btn dark" type="submit" data-send="whatsapp">Send by WhatsApp</button>
+      <button class="btn dark" type="submit" data-send="email">Send by email</button>
+    </p>
+    <p class="small send-note">This opens your own app with the letter written out, so you can read it before it goes.</p>
+  </form>
+  <div class="direct">
+    <p>Or just ring<br><a class="big" data-link="phone"><span data-detail="phone"></span></a></p>
+    <p>WhatsApp<br><a class="big" data-link="whatsapp"><span data-detail="whatsapp"></span></a></p>
+    <p>Email<br><a class="big" data-link="email"><span data-detail="email"></span></a></p>
+    <p class="area">Working in and around <span data-detail="area"></span>.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/logo-on-dark.svg" width="972" height="800" alt="Lillypad Plumbing and Heating" loading="lazy">
+  <nav aria-label="Footer"><a href="#water">Plumbing</a><a href="#gas">Gas and boilers</a><a href="#air">Heat pumps</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a></nav>
+</footer>
+
+<nav class="dock" aria-label="Quick links">
+  <a class="wide" href="#water">Plumbing</a><a class="wide" href="#gas">Gas</a><a class="wide" href="#air">Heat pumps</a>
+  <a data-link="whatsapp">WhatsApp</a><a class="call" data-link="phone">Call</a>
+</nav>
+<div class="wipe" aria-hidden="true"></div>
+
+<script src="js/config.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/pond.js" defer></script>
+<script src="js/water.js" defer></script>
+<script src="js/flame.js" defer></script>
+<script src="js/air.js" defer></script>
+</body>
+</html>
