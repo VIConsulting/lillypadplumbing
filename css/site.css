@@ -114,6 +114,25 @@ fieldset input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
 .badge-slot img{width:80px}
 .badge-slot:empty{display:none}
 
+/* Power flush */
+.flush{position:relative;background:linear-gradient(#143345,#2b617c 620px);color:#fff}
+.flush-top{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px 3vw;padding:clamp(48px,8vh,90px) var(--gutter) 0}
+.flush-canvas{position:absolute;inset:0;width:100%;height:100%}
+.flush .copy{position:relative;padding-bottom:clamp(90px,15vh,135px)}
+.flush-house{height:clamp(480px,80vh,720px);align-self:end}
+.flush-low{position:relative;background:#3a271b;padding:clamp(24px,4vh,44px) var(--gutter) clamp(56px,9vh,110px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(36px,7vw,110px)}
+.flush-low p{margin-top:14px;max-width:32em}
+.flush-low .btn.quiet{margin-top:24px}
+.flush-control{margin:0;max-width:520px}
+.flush-control label{display:block;margin-top:22px}
+.flush-step{display:block;margin-top:clamp(20px,4vh,40px);padding-left:20px;border-left:5px solid var(--orange);min-height:8em;max-width:27em;font-size:17px}
+.flush-step b{display:block;font-size:22px}
+.flush-play{min-width:9.5em;justify-content:center}
+.weather.flush-control input::-webkit-slider-runnable-track{background:linear-gradient(90deg,#a8611f,#7ac8ec 75%,#8cc63f)}
+.weather.flush-control input::-moz-range-track{background:linear-gradient(90deg,#a8611f,#7ac8ec 75%,#8cc63f)}
+.weather.flush-control input::-webkit-slider-thumb{background:#fff}
+.weather.flush-control input::-moz-range-thumb{background:#fff}
+
 /* Air */
 .air{--sky:#a8dcf2;--room:#f9a94a;background:linear-gradient(90deg,var(--sky) 50%,var(--room) 50%)}
 .air-top,.air-low{display:grid;grid-template-columns:1fr 1fr}
@@ -188,7 +207,10 @@ footer a:hover{text-decoration:underline}
   .floats{gap:24px 12px}
   .floats li{padding:8px 18px 11px}
   .gas-top,.air-low,.contact{grid-template-columns:minmax(0,1fr)}
-  .hob{grid-template-columns:minmax(0,1fr)}
+  .hob,.flush-top,.flush-low{grid-template-columns:minmax(0,1fr)}
+  .flush-house{height:min(98vw,76vh);margin:0 -14px}
+  .flush .copy{padding:0}
+  .flush-step{min-height:9.8em}
   .flame-note{min-height:0}
   .air{background:linear-gradient(90deg,var(--sky) 50%,var(--room) 50%)}
   .air-top{grid-template-columns:minmax(0,1fr)}
